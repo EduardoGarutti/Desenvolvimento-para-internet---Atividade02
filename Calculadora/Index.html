@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class = "container">
+        <h1>Calculadora</h1>
+
+        <label for="num1">Numero 1</label>
+        <input type="number" id="num1" name="num1">
+        <br><br>
+
+        <label for="num2">Numero 2:</label>
+        <input type="number" id="num2" name="num2">
+        <br><br>
+
+        <label for="op">Operação: </label>
+            <select id="op" name="op">
+                    <option value="+">Soma</option>
+                    <option value="-">Subtração</option>
+                    <option value="*">Multiplicação</option>
+                    <option value="/">Divisão</option>
+            </select>
+        <br><br>
+
+        <button id="botao-calcular">Calcular</button>
+        <br><br>
+
+        <h3>Resultado: <span id="resultado">0</span></h3>
+        <br><br>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
